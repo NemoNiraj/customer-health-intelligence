@@ -1,0 +1,74 @@
+[
+    {
+        "account_id": 1,
+        "account_name": "Acme Corp",
+        "risk_type": "Support Escalation",
+        "severity": "High",
+        "reason": "Open P1 support ticket detected",
+        "created_at": "2026-05-15T00:01:13.348532",
+        "route_to": "Escalation Team"
+    },
+    {
+        "account_id": 20,
+        "account_name": "DataPulse Analytics",
+        "risk_type": "Support Escalation",
+        "severity": "High",
+        "reason": "Open P1 support ticket detected",
+        "created_at": "2026-05-15T00:01:13.348866",
+        "route_to": "Escalation Team"
+    },
+    {
+        "account_id": 1,
+        "account_name": "Acme Corp",
+        "risk_type": "Customer Satisfaction Risk",
+        "severity": "Medium",
+        "reason": "Low average NPS score: 3.67",
+        "created_at": "2026-05-15T00:01:13.349849",
+        "route_to": "Customer Success Manager"
+    },
+    {
+        "account_id": 12,
+        "account_name": "RetailNest",
+        "risk_type": "Customer Satisfaction Risk",
+        "severity": "Medium",
+        "reason": "Low average NPS score: 4.50",
+        "created_at": "2026-05-15T00:01:13.350122",
+        "route_to": "Customer Success Manager"
+    },
+    {
+        "account_id": 4,
+        "account_name": "BrightPath Health",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 34.47%",
+        "created_at": "2026-05-15T00:01:13.350698",
+        "route_to": "General Queue"
+    },
+    {
+        "account_id": 7,
+        "account_name": "VaultSecure",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 37.15%",
+        "created_at": "2026-05-15T00:01:13.350951",
+        "route_to": "General Queue"
+    },
+    {
+        "account_id": 8,
+        "account_name": "PipelineHQ",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 39.82%",
+        "created_at": "2026-05-15T00:01:13.351200",
+        "route_to": "General Queue"
+    },
+    {
+        "account_id": 12,
+        "account_name": "RetailNest",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 35.18%",
+        "created_at": "2026-05-15T00:01:13.351452",
+        "route_to": "General Queue"
+    }
+]

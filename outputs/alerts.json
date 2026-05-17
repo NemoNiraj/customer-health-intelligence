@@ -1,0 +1,66 @@
+[
+    {
+        "account_id": 1,
+        "account_name": "Acme Corp",
+        "risk_type": "Support Escalation",
+        "severity": "High",
+        "reason": "Open P1 support ticket detected",
+        "created_at": "2026-05-15T12:32:15.527293"
+    },
+    {
+        "account_id": 20,
+        "account_name": "DataPulse Analytics",
+        "risk_type": "Support Escalation",
+        "severity": "High",
+        "reason": "Open P1 support ticket detected",
+        "created_at": "2026-05-15T12:32:15.527614"
+    },
+    {
+        "account_id": 1,
+        "account_name": "Acme Corp",
+        "risk_type": "Customer Satisfaction Risk",
+        "severity": "Medium",
+        "reason": "Low average NPS score: 3.67",
+        "created_at": "2026-05-15T12:32:15.528413"
+    },
+    {
+        "account_id": 12,
+        "account_name": "RetailNest",
+        "risk_type": "Customer Satisfaction Risk",
+        "severity": "Medium",
+        "reason": "Low average NPS score: 4.50",
+        "created_at": "2026-05-15T12:32:15.528837"
+    },
+    {
+        "account_id": 4,
+        "account_name": "BrightPath Health",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 34.47%",
+        "created_at": "2026-05-15T12:32:15.529797"
+    },
+    {
+        "account_id": 7,
+        "account_name": "VaultSecure",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 37.15%",
+        "created_at": "2026-05-15T12:32:15.530095"
+    },
+    {
+        "account_id": 8,
+        "account_name": "PipelineHQ",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 39.82%",
+        "created_at": "2026-05-15T12:32:15.530356"
+    },
+    {
+        "account_id": 12,
+        "account_name": "RetailNest",
+        "risk_type": "Low Product Adoption",
+        "severity": "Medium",
+        "reason": "Feature adoption only 35.18%",
+        "created_at": "2026-05-15T12:32:15.530614"
+    }
+]

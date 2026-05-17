@@ -1,0 +1,26 @@
+account_id,account_name,industry,plan_tier,arr,num_seats,contract_start_date,contract_end_date,csm_assigned,archetype_hint
+1,Acme Corp,Cybersecurity,Enterprise,104196,8,2025-02-17,2027-02-17,Sarah Chen,at_risk_support
+2,TechStart Inc,E-Commerce,Starter,77668,12,2025-09-01,2027-09-01,Sarah Chen,healthy_growing
+3,NovaPay,FinTech,Enterprise,222367,15,2025-07-12,2027-07-12,Aisha Rahman,healthy_stable
+4,BrightPath Health,EdTech,Professional,73540,12,2026-01-11,2027-01-11,Sarah Chen,new_onboarding
+5,Learnly,LogisticsTech,Enterprise,79091,11,2024-06-24,2026-06-24,James O'Brien,healthy_growing
+6,ShipFast Logistics,EdTech,Professional,162523,5,2025-05-26,2026-05-26,James O'Brien,at_risk_declining
+7,VaultSecure,MarTech,Professional,57802,15,2026-02-08,2027-02-08,Marcus Johnson,new_onboarding
+8,PipelineHQ,Cybersecurity,Enterprise,194278,6,2024-07-21,2026-07-21,James O'Brien,at_risk_declining
+9,TalentForge,E-Commerce,Enterprise,246065,5,2025-04-24,2027-04-24,Aisha Rahman,healthy_growing
+10,AdVantage Media,MarTech,Starter,181824,14,2025-08-28,2026-08-28,Priya Patel,at_risk_declining
+11,ComplianceAI,MarTech,Enterprise,66560,12,2024-01-08,2027-01-07,Marcus Johnson,healthy_growing
+12,RetailNest,EdTech,Enterprise,109564,18,2025-08-11,2026-08-11,Sarah Chen,at_risk_support
+13,CloudBridge Systems,HealthTech,Professional,150484,20,2024-07-20,2026-07-20,Aisha Rahman,healthy_stable
+14,SpectraData,MarTech,Professional,175922,6,2023-12-27,2026-12-26,Sarah Chen,healthy_growing
+15,FinEdge Capital,EdTech,Enterprise,177990,16,2025-06-30,2027-06-30,Priya Patel,at_risk_declining
+16,MedConnect,E-Commerce,Starter,170054,8,2023-12-19,2026-12-18,Sarah Chen,healthy_stable
+17,CodeCraft Labs,Cybersecurity,Starter,176894,19,2024-01-25,2027-01-24,Priya Patel,healthy_stable
+18,GreenSupply Co,HealthTech,Enterprise,451634,41,2025-04-30,2027-04-30,Sarah Chen,champion
+19,LegalEase,MarTech,Enterprise,46075,19,2025-07-03,2027-07-03,Priya Patel,at_risk_declining
+20,DataPulse Analytics,E-Commerce,Starter,113139,14,2024-03-11,2027-03-11,Marcus Johnson,at_risk_support
+21,SwiftHire,HRTech,Enterprise,130316,6,2023-10-17,2026-10-16,Sarah Chen,at_risk_support
+22,Beacon Insurance,MarTech,Enterprise,108247,6,2024-03-27,2027-03-27,Aisha Rahman,healthy_growing
+23,NexGen Robotics,EdTech,Enterprise,61675,15,2024-05-10,2026-05-10,Sarah Chen,at_risk_declining
+24,UrbanGrid Energy,FinTech,Professional,163728,19,2024-10-28,2026-10-28,Priya Patel,healthy_growing
+25,ClearView Optics,LegalTech,Starter,186596,19,2024-10-12,2026-10-12,Marcus Johnson,healthy_stable

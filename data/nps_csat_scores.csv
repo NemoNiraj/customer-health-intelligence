@@ -1,0 +1,77 @@
+account_id,survey_date,nps_score,csat_score,respondent_role,verbatim_feedback
+1,2025-10-18,5,2.6,CS Director,Too many manual workarounds required. Expected more automation.
+1,2025-12-28,3,2.5,CS Director,Our team has stopped using several features due to performance issues.
+1,2026-01-21,3,2.6,CS Ops Manager,Frustrated with the frequent bugs. Support response times have been slow.
+2,2025-06-26,6,4.1,VP of CS,Useful overall. Onboarding was a bit rocky but support helped.
+2,2025-10-18,7,4.1,Head of CX,Solid foundation but we're waiting on some key integrations.
+3,2025-04-10,7,3.7,CS Ops Manager,Decent tool. We use it but haven't fully adopted all features yet.
+3,2025-07-27,8,3.6,Head of CX,Love the product — it's become essential for our CS team's daily workflow.
+3,2025-12-16,8,3.6,CS Ops Manager,Our team relies on this daily. Would love to see more Salesforce integration depth.
+4,2025-06-12,8,4.7,VP of CS,Our team relies on this daily. Would love to see more Salesforce integration depth.
+4,2025-07-03,8,4.3,Senior CSM,Love the product — it's become essential for our CS team's daily workflow.
+4,2025-09-19,7,4.3,CS Ops Manager,Useful overall. Onboarding was a bit rocky but support helped.
+4,2025-09-28,7,4.1,CS Ops Manager,Solid foundation but we're waiting on some key integrations.
+5,2025-05-07,9,3.9,CSM,Best CS tool we've used. The ROI has been clear since month one.
+5,2025-08-02,7,4.0,CSM,Decent tool. We use it but haven't fully adopted all features yet.
+6,2025-06-08,8,2.5,CSM,Best CS tool we've used. The ROI has been clear since month one.
+6,2025-06-25,6,2.6,Head of CX,Does what we need but the UI could be more intuitive.
+6,2025-07-07,7,2.9,Senior CSM,Solid foundation but we're waiting on some key integrations.
+6,2025-07-10,8,2.5,Head of CX,Great platform. The recent AI insights feature is a game-changer.
+7,2025-10-08,7,3.6,CS Director,Does what we need but the UI could be more intuitive.
+7,2026-01-28,7,3.6,Head of CX,Solid foundation but we're waiting on some key integrations.
+7,2026-02-03,6,3.4,Senior CSM,Solid foundation but we're waiting on some key integrations.
+7,2026-02-04,7,3.8,VP of CS,Decent tool. We use it but haven't fully adopted all features yet.
+8,2025-05-29,5,1.7,CS Ops Manager,We're not seeing the ROI we expected. Considering alternatives.
+8,2026-01-02,6,2.9,Head of CX,Good product but some features feel half-baked. Dashboard needs work.
+9,2025-09-21,9,4.6,CSM,Excellent support team and the product keeps getting better.
+9,2025-10-31,9,4.6,VP of CS,Excellent support team and the product keeps getting better.
+9,2025-12-15,8,4.9,CS Ops Manager,Great platform. The recent AI insights feature is a game-changer.
+10,2025-09-10,6,2.6,CS Director,Good product but some features feel half-baked. Dashboard needs work.
+10,2025-11-07,8,2.9,CS Ops Manager,Excellent support team and the product keeps getting better.
+10,2025-12-08,7,3.2,Senior CSM,Decent tool. We use it but haven't fully adopted all features yet.
+11,2025-07-13,7,3.9,VP of CS,Solid foundation but we're waiting on some key integrations.
+11,2025-11-17,7,4.1,CS Director,Solid foundation but we're waiting on some key integrations.
+11,2026-02-05,8,3.8,CS Ops Manager,Great platform. The recent AI insights feature is a game-changer.
+12,2025-07-13,4,2.8,Head of CX,The product has potential but it's not reliable enough for our team.
+12,2026-01-15,5,3.2,CSM,Too many manual workarounds required. Expected more automation.
+13,2025-06-14,7,4.2,Senior CSM,Does what we need but the UI could be more intuitive.
+13,2025-08-12,8,4.1,Senior CSM,Great platform. The recent AI insights feature is a game-changer.
+13,2025-10-29,8,4.0,VP of CS,Best CS tool we've used. The ROI has been clear since month one.
+13,2025-12-06,7,3.9,CS Ops Manager,Good product but some features feel half-baked. Dashboard needs work.
+14,2025-04-13,8,4.2,VP of CS,Our team relies on this daily. Would love to see more Salesforce integration depth.
+14,2025-04-28,6,4.2,Head of CX,Solid foundation but we're waiting on some key integrations.
+14,2025-05-21,8,4.2,Head of CX,Our team relies on this daily. Would love to see more Salesforce integration depth.
+14,2025-08-16,7,4.4,VP of CS,Solid foundation but we're waiting on some key integrations.
+15,2025-08-12,7,2.8,VP of CS,Decent tool. We use it but haven't fully adopted all features yet.
+15,2025-08-23,5,2.7,Head of CX,Frustrated with the frequent bugs. Support response times have been slow.
+15,2025-09-12,5,2.8,CSM,The product has potential but it's not reliable enough for our team.
+16,2025-06-21,7,4.7,Senior CSM,Solid foundation but we're waiting on some key integrations.
+16,2025-07-20,7,4.3,CSM,Useful overall. Onboarding was a bit rocky but support helped.
+16,2025-12-29,7,4.4,Head of CX,Decent tool. We use it but haven't fully adopted all features yet.
+17,2025-04-23,8,3.9,Head of CX,Excellent support team and the product keeps getting better.
+17,2025-05-23,10,4.1,CS Director,Best CS tool we've used. The ROI has been clear since month one.
+17,2025-12-21,8,4.2,Senior CSM,Love the product — it's become essential for our CS team's daily workflow.
+18,2025-05-19,8,4.7,VP of CS,Excellent support team and the product keeps getting better.
+18,2025-09-07,9,4.6,CS Ops Manager,Our team relies on this daily. Would love to see more Salesforce integration depth.
+18,2025-10-05,9,5.0,CS Director,Excellent support team and the product keeps getting better.
+18,2025-10-17,9,4.6,VP of CS,Love the product — it's become essential for our CS team's daily workflow.
+19,2025-10-29,6,3.1,CS Director,Good product but some features feel half-baked. Dashboard needs work.
+19,2025-11-18,7,3.1,CSM,Solid foundation but we're waiting on some key integrations.
+19,2026-01-30,8,3.2,CS Ops Manager,Great platform. The recent AI insights feature is a game-changer.
+19,2026-02-21,7,3.4,CSM,Useful overall. Onboarding was a bit rocky but support helped.
+20,2025-05-01,5,2.8,Head of CX,Our team has stopped using several features due to performance issues.
+20,2025-05-26,7,2.7,CS Director,Solid foundation but we're waiting on some key integrations.
+20,2025-08-29,5,3.2,VP of CS,Frustrated with the frequent bugs. Support response times have been slow.
+20,2025-12-08,6,3.4,VP of CS,Decent tool. We use it but haven't fully adopted all features yet.
+21,2025-07-07,4,2.7,Senior CSM,Too many manual workarounds required. Expected more automation.
+21,2025-11-09,6,2.5,CS Ops Manager,Does what we need but the UI could be more intuitive.
+21,2025-11-18,5,2.6,CS Ops Manager,Frustrated with the frequent bugs. Support response times have been slow.
+22,2025-06-06,9,4.0,CSM,Our team relies on this daily. Would love to see more Salesforce integration depth.
+22,2026-01-21,9,4.2,CS Ops Manager,Excellent support team and the product keeps getting better.
+23,2025-05-20,5,2.9,Head of CX,We're not seeing the ROI we expected. Considering alternatives.
+23,2025-06-23,5,2.6,Senior CSM,Too many manual workarounds required. Expected more automation.
+23,2025-08-20,5,2.8,Senior CSM,The product has potential but it's not reliable enough for our team.
+24,2025-04-23,6,4.3,Senior CSM,Decent tool. We use it but haven't fully adopted all features yet.
+24,2025-07-25,6,4.0,CS Director,Does what we need but the UI could be more intuitive.
+25,2025-04-11,10,4.1,CS Ops Manager,Great platform. The recent AI insights feature is a game-changer.
+25,2025-12-07,9,3.9,Senior CSM,Great platform. The recent AI insights feature is a game-changer.

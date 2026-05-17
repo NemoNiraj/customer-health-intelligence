@@ -1,0 +1,1514 @@
+[
+  {
+    "meeting_id": "MTG-001-003",
+    "account_id": 1,
+    "account_name": "Acme Corp",
+    "date": "2025-10-26",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with Acme Corp to discuss integration troubleshooting. Quick resolution.",
+    "sentiment": "Neutral",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-001-001",
+    "account_id": 1,
+    "account_name": "Acme Corp",
+    "date": "2025-11-04",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "VP of Engineering (their side)",
+      "Sarah Chen"
+    ],
+    "summary": "Tense call with Acme Corp. They opened by listing 6 unresolved support tickets, including 2 P1s that have been open for over 2 weeks. Their team is spending too much time on workarounds. They like the product conceptually but said 'reliability is non-negotiable.' Threatened to escalate to our leadership if P1s aren't resolved by Friday. Action items: escalate P1 tickets internally, daily status updates to customer until resolved.",
+    "sentiment": "Very Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-001-002",
+    "account_id": 1,
+    "account_name": "Acme Corp",
+    "date": "2026-01-26",
+    "type": "Support Escalation Review",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen",
+      "Support Lead"
+    ],
+    "summary": "Follow-up with Acme Corp after resolving the 2 P1 tickets. One was a race condition in our webhook delivery, the other was a permissions bug after their SSO migration. Customer acknowledged the fixes but said trust is damaged. They want a dedicated support channel and faster SLA for P1/P2 tickets. Currently not at risk of churning but satisfaction is low. Action items: proposal for premium support tier, schedule monthly reliability review.",
+    "sentiment": "Neutral-Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-001-004",
+    "account_id": 1,
+    "account_name": "Acme Corp",
+    "date": "2026-01-28",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with Acme Corp to discuss integration troubleshooting. Productive conversation.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-001-005",
+    "account_id": 1,
+    "account_name": "Acme Corp",
+    "date": "2026-03-24",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with Acme Corp to discuss upcoming renewal. Quick resolution.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-002-005",
+    "account_id": 2,
+    "account_name": "TechStart Inc",
+    "date": "2025-10-31",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with TechStart Inc to discuss upcoming renewal. Good engagement from their team.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-002-003",
+    "account_id": 2,
+    "account_name": "TechStart Inc",
+    "date": "2025-12-12",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with TechStart Inc to discuss upcoming renewal. Productive conversation.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-002-002",
+    "account_id": 2,
+    "account_name": "TechStart Inc",
+    "date": "2026-01-24",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "Sarah Chen"
+    ],
+    "summary": "Conducted advanced training for TechStart Inc's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-002-004",
+    "account_id": 2,
+    "account_name": "TechStart Inc",
+    "date": "2026-02-23",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with TechStart Inc to discuss quarterly planning. Good engagement from their team.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-002-001",
+    "account_id": 2,
+    "account_name": "TechStart Inc",
+    "date": "2026-03-08",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen"
+    ],
+    "summary": "Routine check-in with TechStart Inc. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-003-001",
+    "account_id": 3,
+    "account_name": "NovaPay",
+    "date": "2025-12-11",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CSM Lead",
+      "Aisha Rahman"
+    ],
+    "summary": "Standard monthly sync with NovaPay. No major issues. Usage is steady. They're satisfied with current feature set but not exploring new capabilities proactively. Gently suggested they look at the AI insights module \u2014 they said they'd consider it next quarter. Renewal is 7 months out, no red flags. Action items: send AI insights one-pager, schedule demo if interested.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-003-003",
+    "account_id": 3,
+    "account_name": "NovaPay",
+    "date": "2026-01-24",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with NovaPay to discuss new team member onboarding. Productive conversation.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-003-005",
+    "account_id": 3,
+    "account_name": "NovaPay",
+    "date": "2026-02-08",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with NovaPay to discuss new team member onboarding. Productive conversation.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-003-004",
+    "account_id": 3,
+    "account_name": "NovaPay",
+    "date": "2026-02-12",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with NovaPay to discuss upcoming renewal. Quick resolution.",
+    "sentiment": "Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-003-002",
+    "account_id": 3,
+    "account_name": "NovaPay",
+    "date": "2026-02-14",
+    "type": "Quarterly Business Review",
+    "attendees": [
+      "CS Director",
+      "VP of Operations",
+      "Aisha Rahman"
+    ],
+    "summary": "QBR with NovaPay. Presented usage analytics showing stable adoption across their team. They acknowledged value but flagged that leadership wants to see clearer ROI metrics for their board. Requested help building a business case deck. No churn risk but need to strengthen executive alignment. Action items: prepare ROI analysis, schedule exec sponsor meeting.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-004-001",
+    "account_id": 4,
+    "account_name": "BrightPath Health",
+    "date": "2026-02-03",
+    "type": "Post-Go-Live Review",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen"
+    ],
+    "summary": "2-week post-go-live review with BrightPath Health. Adoption is encouraging \u2014 8 of 10 users active daily. The team particularly likes the meeting intelligence feature. A few UX complaints about the navigation (too many clicks to get to account details). One P3 bug with CSV exports. Overall very positive start. They're already asking about features on the next tier. Action items: log UX feedback for product, share advanced tips doc, schedule 30-day check-in.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-004-002",
+    "account_id": 4,
+    "account_name": "BrightPath Health",
+    "date": "2026-02-16",
+    "type": "Implementation Check-in",
+    "attendees": [
+      "CS Director",
+      "IT Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Week 3 check-in with BrightPath Health. Data migration completed successfully \u2014 4,800 of 5,000 records imported (200 had formatting issues, working through them). Salesforce integration is connected but having some field mapping issues with their custom objects. Team is starting to log in and explore. Two users already set up custom alerts. Timeline is on track for go-live next week. Action items: resolve custom object mapping, prepare go-live checklist.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-004-003",
+    "account_id": 4,
+    "account_name": "BrightPath Health",
+    "date": "2026-03-19",
+    "type": "Kickoff Call",
+    "attendees": [
+      "CS Director",
+      "IT Admin",
+      "CS Team (4 members)",
+      "Sarah Chen"
+    ],
+    "summary": "Great kickoff with BrightPath Health. 6 attendees from their CS team, all engaged. Walked through implementation timeline: data migration (week 1-2), Salesforce integration (week 2-3), user training (week 3-4), go-live (week 5). Their IT team has already prepared API credentials. Main concern is data migration from their legacy spreadsheet-based system \u2014 ~5,000 customer records. Action items: send data migration template, schedule Salesforce integration workshop.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-005-003",
+    "account_id": 5,
+    "account_name": "Learnly",
+    "date": "2025-11-21",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "James O'Brien"
+    ],
+    "summary": "Brief call with Learnly to discuss feature question. Follow-up needed.",
+    "sentiment": "Neutral",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-005-002",
+    "account_id": 5,
+    "account_name": "Learnly",
+    "date": "2025-12-04",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "James O'Brien"
+    ],
+    "summary": "Conducted advanced training for Learnly's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-005-001",
+    "account_id": 5,
+    "account_name": "Learnly",
+    "date": "2026-01-15",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "James O'Brien"
+    ],
+    "summary": "Routine check-in with Learnly. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-005-004",
+    "account_id": 5,
+    "account_name": "Learnly",
+    "date": "2026-03-18",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "James O'Brien"
+    ],
+    "summary": "Brief call with Learnly to discuss quarterly planning. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-006-004",
+    "account_id": 6,
+    "account_name": "ShipFast Logistics",
+    "date": "2025-11-19",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "James O'Brien"
+    ],
+    "summary": "Brief call with ShipFast Logistics to discuss integration troubleshooting. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-006-001",
+    "account_id": 6,
+    "account_name": "ShipFast Logistics",
+    "date": "2025-12-18",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "Interim CS Lead",
+      "James O'Brien"
+    ],
+    "summary": "Concerning check-in with ShipFast Logistics. DAU has dropped 25% over the last 2 months. Primary champion (their CS Director) left the company 6 weeks ago and hasn't been replaced. New interim lead is unfamiliar with the platform and seemed disengaged during the call. They mentioned evaluating 'all vendor relationships.' Action items: urgently schedule executive re-engagement, prepare ROI deck, loop in AE.",
+    "sentiment": "Negative",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-006-002",
+    "account_id": 6,
+    "account_name": "ShipFast Logistics",
+    "date": "2025-12-29",
+    "type": "Re-engagement Meeting",
+    "attendees": [
+      "VP of CS (new)",
+      "James O'Brien",
+      "Account Executive"
+    ],
+    "summary": "Attempted re-engagement with ShipFast Logistics's new VP of CS. She was polite but non-committal. Said her priority is 'rationalizing the tech stack' and that she needs to understand what each tool does before committing. Usage continues to decline \u2014 only 3 of their original 12 active users logged in last month. She agreed to a product walkthrough next week. Action items: prepare customized demo, compile usage data showing past value delivered, identify quick wins.",
+    "sentiment": "Negative",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-006-003",
+    "account_id": 6,
+    "account_name": "ShipFast Logistics",
+    "date": "2026-03-18",
+    "type": "Escalation Call",
+    "attendees": [
+      "Interim CS Lead",
+      "IT Director",
+      "James O'Brien",
+      "Engineering Lead"
+    ],
+    "summary": "Emergency call with ShipFast Logistics after they reported data sync failures for 3 consecutive days. Their Salesforce integration broke after a Salesforce API version upgrade and our system didn't handle it gracefully. They expressed frustration that this is the second integration issue in 2 months. Engineering deployed a hotfix during the call. Need to rebuild trust. Action items: RCA document within 48 hours, weekly stability check-ins for next month.",
+    "sentiment": "Very Negative",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-007-001",
+    "account_id": 7,
+    "account_name": "VaultSecure",
+    "date": "2025-10-24",
+    "type": "Kickoff Call",
+    "attendees": [
+      "CS Director",
+      "IT Admin",
+      "CS Team (4 members)",
+      "Marcus Johnson"
+    ],
+    "summary": "Great kickoff with VaultSecure. 6 attendees from their CS team, all engaged. Walked through implementation timeline: data migration (week 1-2), Salesforce integration (week 2-3), user training (week 3-4), go-live (week 5). Their IT team has already prepared API credentials. Main concern is data migration from their legacy spreadsheet-based system \u2014 ~5,000 customer records. Action items: send data migration template, schedule Salesforce integration workshop.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-007-003",
+    "account_id": 7,
+    "account_name": "VaultSecure",
+    "date": "2025-11-12",
+    "type": "Implementation Check-in",
+    "attendees": [
+      "CS Director",
+      "IT Admin",
+      "Marcus Johnson"
+    ],
+    "summary": "Week 3 check-in with VaultSecure. Data migration completed successfully \u2014 4,800 of 5,000 records imported (200 had formatting issues, working through them). Salesforce integration is connected but having some field mapping issues with their custom objects. Team is starting to log in and explore. Two users already set up custom alerts. Timeline is on track for go-live next week. Action items: resolve custom object mapping, prepare go-live checklist.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-007-002",
+    "account_id": 7,
+    "account_name": "VaultSecure",
+    "date": "2026-01-27",
+    "type": "Post-Go-Live Review",
+    "attendees": [
+      "CS Director",
+      "Marcus Johnson"
+    ],
+    "summary": "2-week post-go-live review with VaultSecure. Adoption is encouraging \u2014 8 of 10 users active daily. The team particularly likes the meeting intelligence feature. A few UX complaints about the navigation (too many clicks to get to account details). One P3 bug with CSV exports. Overall very positive start. They're already asking about features on the next tier. Action items: log UX feedback for product, share advanced tips doc, schedule 30-day check-in.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-008-004",
+    "account_id": 8,
+    "account_name": "PipelineHQ",
+    "date": "2025-11-21",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "James O'Brien"
+    ],
+    "summary": "Brief call with PipelineHQ to discuss upcoming renewal. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-008-003",
+    "account_id": 8,
+    "account_name": "PipelineHQ",
+    "date": "2025-12-03",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "Interim CS Lead",
+      "James O'Brien"
+    ],
+    "summary": "Concerning check-in with PipelineHQ. DAU has dropped 25% over the last 2 months. Primary champion (their CS Director) left the company 6 weeks ago and hasn't been replaced. New interim lead is unfamiliar with the platform and seemed disengaged during the call. They mentioned evaluating 'all vendor relationships.' Action items: urgently schedule executive re-engagement, prepare ROI deck, loop in AE.",
+    "sentiment": "Negative",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-008-002",
+    "account_id": 8,
+    "account_name": "PipelineHQ",
+    "date": "2026-01-11",
+    "type": "Escalation Call",
+    "attendees": [
+      "Interim CS Lead",
+      "IT Director",
+      "James O'Brien",
+      "Engineering Lead"
+    ],
+    "summary": "Emergency call with PipelineHQ after they reported data sync failures for 3 consecutive days. Their Salesforce integration broke after a Salesforce API version upgrade and our system didn't handle it gracefully. They expressed frustration that this is the second integration issue in 2 months. Engineering deployed a hotfix during the call. Need to rebuild trust. Action items: RCA document within 48 hours, weekly stability check-ins for next month.",
+    "sentiment": "Very Negative",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-008-001",
+    "account_id": 8,
+    "account_name": "PipelineHQ",
+    "date": "2026-02-20",
+    "type": "Re-engagement Meeting",
+    "attendees": [
+      "VP of CS (new)",
+      "James O'Brien",
+      "Account Executive"
+    ],
+    "summary": "Attempted re-engagement with PipelineHQ's new VP of CS. She was polite but non-committal. Said her priority is 'rationalizing the tech stack' and that she needs to understand what each tool does before committing. Usage continues to decline \u2014 only 3 of their original 12 active users logged in last month. She agreed to a product walkthrough next week. Action items: prepare customized demo, compile usage data showing past value delivered, identify quick wins.",
+    "sentiment": "Negative",
+    "csm": "James O'Brien"
+  },
+  {
+    "meeting_id": "MTG-009-005",
+    "account_id": 9,
+    "account_name": "TalentForge",
+    "date": "2025-11-09",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with TalentForge to discuss new team member onboarding. Productive conversation.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-009-002",
+    "account_id": 9,
+    "account_name": "TalentForge",
+    "date": "2025-12-14",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "Aisha Rahman"
+    ],
+    "summary": "Routine check-in with TalentForge. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-009-001",
+    "account_id": 9,
+    "account_name": "TalentForge",
+    "date": "2025-12-29",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "Aisha Rahman"
+    ],
+    "summary": "Conducted advanced training for TalentForge's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-009-004",
+    "account_id": 9,
+    "account_name": "TalentForge",
+    "date": "2025-12-31",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with TalentForge to discuss upcoming renewal. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-009-003",
+    "account_id": 9,
+    "account_name": "TalentForge",
+    "date": "2026-03-05",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with TalentForge to discuss integration troubleshooting. Productive conversation.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-010-002",
+    "account_id": 10,
+    "account_name": "AdVantage Media",
+    "date": "2025-10-27",
+    "type": "Escalation Call",
+    "attendees": [
+      "Interim CS Lead",
+      "IT Director",
+      "Priya Patel",
+      "Engineering Lead"
+    ],
+    "summary": "Emergency call with AdVantage Media after they reported data sync failures for 3 consecutive days. Their Salesforce integration broke after a Salesforce API version upgrade and our system didn't handle it gracefully. They expressed frustration that this is the second integration issue in 2 months. Engineering deployed a hotfix during the call. Need to rebuild trust. Action items: RCA document within 48 hours, weekly stability check-ins for next month.",
+    "sentiment": "Very Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-010-003",
+    "account_id": 10,
+    "account_name": "AdVantage Media",
+    "date": "2025-12-18",
+    "type": "Re-engagement Meeting",
+    "attendees": [
+      "VP of CS (new)",
+      "Priya Patel",
+      "Account Executive"
+    ],
+    "summary": "Attempted re-engagement with AdVantage Media's new VP of CS. She was polite but non-committal. Said her priority is 'rationalizing the tech stack' and that she needs to understand what each tool does before committing. Usage continues to decline \u2014 only 3 of their original 12 active users logged in last month. She agreed to a product walkthrough next week. Action items: prepare customized demo, compile usage data showing past value delivered, identify quick wins.",
+    "sentiment": "Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-010-004",
+    "account_id": 10,
+    "account_name": "AdVantage Media",
+    "date": "2025-12-20",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with AdVantage Media to discuss feature question. Productive conversation.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-010-001",
+    "account_id": 10,
+    "account_name": "AdVantage Media",
+    "date": "2026-01-17",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "Interim CS Lead",
+      "Priya Patel"
+    ],
+    "summary": "Concerning check-in with AdVantage Media. DAU has dropped 25% over the last 2 months. Primary champion (their CS Director) left the company 6 weeks ago and hasn't been replaced. New interim lead is unfamiliar with the platform and seemed disengaged during the call. They mentioned evaluating 'all vendor relationships.' Action items: urgently schedule executive re-engagement, prepare ROI deck, loop in AE.",
+    "sentiment": "Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-011-004",
+    "account_id": 11,
+    "account_name": "ComplianceAI",
+    "date": "2025-12-24",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with ComplianceAI to discuss feature question. Good engagement from their team.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-011-005",
+    "account_id": 11,
+    "account_name": "ComplianceAI",
+    "date": "2026-01-24",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with ComplianceAI to discuss feature question. Good engagement from their team.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-011-002",
+    "account_id": 11,
+    "account_name": "ComplianceAI",
+    "date": "2026-02-20",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "Marcus Johnson"
+    ],
+    "summary": "Conducted advanced training for ComplianceAI's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-011-001",
+    "account_id": 11,
+    "account_name": "ComplianceAI",
+    "date": "2026-03-19",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "Marcus Johnson"
+    ],
+    "summary": "Routine check-in with ComplianceAI. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-011-003",
+    "account_id": 11,
+    "account_name": "ComplianceAI",
+    "date": "2026-03-22",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with ComplianceAI to discuss feature question. Good engagement from their team.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-012-002",
+    "account_id": 12,
+    "account_name": "RetailNest",
+    "date": "2025-11-21",
+    "type": "Support Escalation Review",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen",
+      "Support Lead"
+    ],
+    "summary": "Follow-up with RetailNest after resolving the 2 P1 tickets. One was a race condition in our webhook delivery, the other was a permissions bug after their SSO migration. Customer acknowledged the fixes but said trust is damaged. They want a dedicated support channel and faster SLA for P1/P2 tickets. Currently not at risk of churning but satisfaction is low. Action items: proposal for premium support tier, schedule monthly reliability review.",
+    "sentiment": "Neutral-Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-012-003",
+    "account_id": 12,
+    "account_name": "RetailNest",
+    "date": "2025-12-02",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with RetailNest to discuss new team member onboarding. Good engagement from their team.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-012-001",
+    "account_id": 12,
+    "account_name": "RetailNest",
+    "date": "2025-12-07",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "VP of Engineering (their side)",
+      "Sarah Chen"
+    ],
+    "summary": "Tense call with RetailNest. They opened by listing 6 unresolved support tickets, including 2 P1s that have been open for over 2 weeks. Their team is spending too much time on workarounds. They like the product conceptually but said 'reliability is non-negotiable.' Threatened to escalate to our leadership if P1s aren't resolved by Friday. Action items: escalate P1 tickets internally, daily status updates to customer until resolved.",
+    "sentiment": "Very Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-012-004",
+    "account_id": 12,
+    "account_name": "RetailNest",
+    "date": "2025-12-09",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with RetailNest to discuss upcoming renewal. Quick resolution.",
+    "sentiment": "Neutral",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-013-001",
+    "account_id": 13,
+    "account_name": "CloudBridge Systems",
+    "date": "2025-10-28",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CSM Lead",
+      "Aisha Rahman"
+    ],
+    "summary": "Standard monthly sync with CloudBridge Systems. No major issues. Usage is steady. They're satisfied with current feature set but not exploring new capabilities proactively. Gently suggested they look at the AI insights module \u2014 they said they'd consider it next quarter. Renewal is 7 months out, no red flags. Action items: send AI insights one-pager, schedule demo if interested.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-013-003",
+    "account_id": 13,
+    "account_name": "CloudBridge Systems",
+    "date": "2025-11-01",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with CloudBridge Systems to discuss upcoming renewal. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-013-002",
+    "account_id": 13,
+    "account_name": "CloudBridge Systems",
+    "date": "2025-12-01",
+    "type": "Quarterly Business Review",
+    "attendees": [
+      "CS Director",
+      "VP of Operations",
+      "Aisha Rahman"
+    ],
+    "summary": "QBR with CloudBridge Systems. Presented usage analytics showing stable adoption across their team. They acknowledged value but flagged that leadership wants to see clearer ROI metrics for their board. Requested help building a business case deck. No churn risk but need to strengthen executive alignment. Action items: prepare ROI analysis, schedule exec sponsor meeting.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-013-004",
+    "account_id": 13,
+    "account_name": "CloudBridge Systems",
+    "date": "2026-01-02",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with CloudBridge Systems to discuss new team member onboarding. Good engagement from their team.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-013-005",
+    "account_id": 13,
+    "account_name": "CloudBridge Systems",
+    "date": "2026-01-04",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with CloudBridge Systems to discuss new team member onboarding. Follow-up needed.",
+    "sentiment": "Neutral",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-014-003",
+    "account_id": 14,
+    "account_name": "SpectraData",
+    "date": "2025-11-02",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with SpectraData to discuss integration troubleshooting. Good engagement from their team.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-014-002",
+    "account_id": 14,
+    "account_name": "SpectraData",
+    "date": "2026-01-05",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen"
+    ],
+    "summary": "Routine check-in with SpectraData. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-014-001",
+    "account_id": 14,
+    "account_name": "SpectraData",
+    "date": "2026-03-04",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "Sarah Chen"
+    ],
+    "summary": "Conducted advanced training for SpectraData's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-015-001",
+    "account_id": 15,
+    "account_name": "FinEdge Capital",
+    "date": "2025-11-10",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "Interim CS Lead",
+      "Priya Patel"
+    ],
+    "summary": "Concerning check-in with FinEdge Capital. DAU has dropped 25% over the last 2 months. Primary champion (their CS Director) left the company 6 weeks ago and hasn't been replaced. New interim lead is unfamiliar with the platform and seemed disengaged during the call. They mentioned evaluating 'all vendor relationships.' Action items: urgently schedule executive re-engagement, prepare ROI deck, loop in AE.",
+    "sentiment": "Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-015-002",
+    "account_id": 15,
+    "account_name": "FinEdge Capital",
+    "date": "2025-12-07",
+    "type": "Escalation Call",
+    "attendees": [
+      "Interim CS Lead",
+      "IT Director",
+      "Priya Patel",
+      "Engineering Lead"
+    ],
+    "summary": "Emergency call with FinEdge Capital after they reported data sync failures for 3 consecutive days. Their Salesforce integration broke after a Salesforce API version upgrade and our system didn't handle it gracefully. They expressed frustration that this is the second integration issue in 2 months. Engineering deployed a hotfix during the call. Need to rebuild trust. Action items: RCA document within 48 hours, weekly stability check-ins for next month.",
+    "sentiment": "Very Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-015-004",
+    "account_id": 15,
+    "account_name": "FinEdge Capital",
+    "date": "2026-01-11",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with FinEdge Capital to discuss quarterly planning. Productive conversation.",
+    "sentiment": "Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-015-005",
+    "account_id": 15,
+    "account_name": "FinEdge Capital",
+    "date": "2026-01-24",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with FinEdge Capital to discuss feature question. Good engagement from their team.",
+    "sentiment": "Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-015-003",
+    "account_id": 15,
+    "account_name": "FinEdge Capital",
+    "date": "2026-02-25",
+    "type": "Re-engagement Meeting",
+    "attendees": [
+      "VP of CS (new)",
+      "Priya Patel",
+      "Account Executive"
+    ],
+    "summary": "Attempted re-engagement with FinEdge Capital's new VP of CS. She was polite but non-committal. Said her priority is 'rationalizing the tech stack' and that she needs to understand what each tool does before committing. Usage continues to decline \u2014 only 3 of their original 12 active users logged in last month. She agreed to a product walkthrough next week. Action items: prepare customized demo, compile usage data showing past value delivered, identify quick wins.",
+    "sentiment": "Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-016-001",
+    "account_id": 16,
+    "account_name": "MedConnect",
+    "date": "2026-01-02",
+    "type": "Quarterly Business Review",
+    "attendees": [
+      "CS Director",
+      "VP of Operations",
+      "Sarah Chen"
+    ],
+    "summary": "QBR with MedConnect. Presented usage analytics showing stable adoption across their team. They acknowledged value but flagged that leadership wants to see clearer ROI metrics for their board. Requested help building a business case deck. No churn risk but need to strengthen executive alignment. Action items: prepare ROI analysis, schedule exec sponsor meeting.",
+    "sentiment": "Neutral",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-016-002",
+    "account_id": 16,
+    "account_name": "MedConnect",
+    "date": "2026-02-27",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CSM Lead",
+      "Sarah Chen"
+    ],
+    "summary": "Standard monthly sync with MedConnect. No major issues. Usage is steady. They're satisfied with current feature set but not exploring new capabilities proactively. Gently suggested they look at the AI insights module \u2014 they said they'd consider it next quarter. Renewal is 7 months out, no red flags. Action items: send AI insights one-pager, schedule demo if interested.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-016-003",
+    "account_id": 16,
+    "account_name": "MedConnect",
+    "date": "2026-03-05",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with MedConnect to discuss integration troubleshooting. Good engagement from their team.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-017-001",
+    "account_id": 17,
+    "account_name": "CodeCraft Labs",
+    "date": "2025-10-26",
+    "type": "Quarterly Business Review",
+    "attendees": [
+      "CS Director",
+      "VP of Operations",
+      "Priya Patel"
+    ],
+    "summary": "QBR with CodeCraft Labs. Presented usage analytics showing stable adoption across their team. They acknowledged value but flagged that leadership wants to see clearer ROI metrics for their board. Requested help building a business case deck. No churn risk but need to strengthen executive alignment. Action items: prepare ROI analysis, schedule exec sponsor meeting.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-017-005",
+    "account_id": 17,
+    "account_name": "CodeCraft Labs",
+    "date": "2025-11-17",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with CodeCraft Labs to discuss quarterly planning. Quick resolution.",
+    "sentiment": "Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-017-004",
+    "account_id": 17,
+    "account_name": "CodeCraft Labs",
+    "date": "2025-12-05",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with CodeCraft Labs to discuss upcoming renewal. Follow-up needed.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-017-002",
+    "account_id": 17,
+    "account_name": "CodeCraft Labs",
+    "date": "2026-02-07",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CSM Lead",
+      "Priya Patel"
+    ],
+    "summary": "Standard monthly sync with CodeCraft Labs. No major issues. Usage is steady. They're satisfied with current feature set but not exploring new capabilities proactively. Gently suggested they look at the AI insights module \u2014 they said they'd consider it next quarter. Renewal is 7 months out, no red flags. Action items: send AI insights one-pager, schedule demo if interested.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-017-003",
+    "account_id": 17,
+    "account_name": "CodeCraft Labs",
+    "date": "2026-02-20",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with CodeCraft Labs to discuss integration troubleshooting. Productive conversation.",
+    "sentiment": "Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-018-003",
+    "account_id": 18,
+    "account_name": "GreenSupply Co",
+    "date": "2025-11-14",
+    "type": "Quarterly Business Review",
+    "attendees": [
+      "VP of CS",
+      "CS Director",
+      "Sarah Chen",
+      "Account Executive"
+    ],
+    "summary": "Strong QBR with GreenSupply Co. They've expanded usage to 3 additional teams since last quarter. VP of CS praised the AI insights feature for helping reduce churn by 12%. Discussed potential case study collaboration. They want early access to the new workflow builder. Action items: schedule case study interview, provision beta access to workflow builder.",
+    "sentiment": "Very Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-018-002",
+    "account_id": 18,
+    "account_name": "GreenSupply Co",
+    "date": "2025-11-18",
+    "type": "Expansion Discussion",
+    "attendees": [
+      "VP of CS",
+      "CFO",
+      "Sarah Chen",
+      "Account Executive"
+    ],
+    "summary": "Met with GreenSupply Co's leadership to discuss expanding the contract. They want to add 50 seats for their APAC team and are interested in the Enterprise tier for advanced analytics. Current ARR renewal is in 4 months. Budget approved internally, waiting on procurement. Action items: send Enterprise pricing proposal, schedule APAC onboarding plan review.",
+    "sentiment": "Very Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-018-001",
+    "account_id": 18,
+    "account_name": "GreenSupply Co",
+    "date": "2026-02-13",
+    "type": "Product Feedback Session",
+    "attendees": [
+      "CS Ops Manager",
+      "Senior Engineer",
+      "Sarah Chen"
+    ],
+    "summary": "Dedicated feedback session with GreenSupply Co's power users. They use the API extensively (150k+ calls/month) and want better rate limiting controls. Requested custom webhook filters and a Snowflake integration. Overall very satisfied \u2014 described us as 'mission critical'. Will share their internal dashboard built on our API as inspiration for our roadmap.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-019-002",
+    "account_id": 19,
+    "account_name": "LegalEase",
+    "date": "2025-11-06",
+    "type": "Escalation Call",
+    "attendees": [
+      "Interim CS Lead",
+      "IT Director",
+      "Priya Patel",
+      "Engineering Lead"
+    ],
+    "summary": "Emergency call with LegalEase after they reported data sync failures for 3 consecutive days. Their Salesforce integration broke after a Salesforce API version upgrade and our system didn't handle it gracefully. They expressed frustration that this is the second integration issue in 2 months. Engineering deployed a hotfix during the call. Need to rebuild trust. Action items: RCA document within 48 hours, weekly stability check-ins for next month.",
+    "sentiment": "Very Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-019-003",
+    "account_id": 19,
+    "account_name": "LegalEase",
+    "date": "2025-12-25",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "Interim CS Lead",
+      "Priya Patel"
+    ],
+    "summary": "Concerning check-in with LegalEase. DAU has dropped 25% over the last 2 months. Primary champion (their CS Director) left the company 6 weeks ago and hasn't been replaced. New interim lead is unfamiliar with the platform and seemed disengaged during the call. They mentioned evaluating 'all vendor relationships.' Action items: urgently schedule executive re-engagement, prepare ROI deck, loop in AE.",
+    "sentiment": "Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-019-001",
+    "account_id": 19,
+    "account_name": "LegalEase",
+    "date": "2025-12-28",
+    "type": "Re-engagement Meeting",
+    "attendees": [
+      "VP of CS (new)",
+      "Priya Patel",
+      "Account Executive"
+    ],
+    "summary": "Attempted re-engagement with LegalEase's new VP of CS. She was polite but non-committal. Said her priority is 'rationalizing the tech stack' and that she needs to understand what each tool does before committing. Usage continues to decline \u2014 only 3 of their original 12 active users logged in last month. She agreed to a product walkthrough next week. Action items: prepare customized demo, compile usage data showing past value delivered, identify quick wins.",
+    "sentiment": "Negative",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-019-004",
+    "account_id": 19,
+    "account_name": "LegalEase",
+    "date": "2026-01-17",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with LegalEase to discuss feature question. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-020-002",
+    "account_id": 20,
+    "account_name": "DataPulse Analytics",
+    "date": "2025-12-14",
+    "type": "Support Escalation Review",
+    "attendees": [
+      "CS Director",
+      "Marcus Johnson",
+      "Support Lead"
+    ],
+    "summary": "Follow-up with DataPulse Analytics after resolving the 2 P1 tickets. One was a race condition in our webhook delivery, the other was a permissions bug after their SSO migration. Customer acknowledged the fixes but said trust is damaged. They want a dedicated support channel and faster SLA for P1/P2 tickets. Currently not at risk of churning but satisfaction is low. Action items: proposal for premium support tier, schedule monthly reliability review.",
+    "sentiment": "Neutral-Negative",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-020-003",
+    "account_id": 20,
+    "account_name": "DataPulse Analytics",
+    "date": "2026-01-19",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with DataPulse Analytics to discuss upcoming renewal. Follow-up needed.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-020-005",
+    "account_id": 20,
+    "account_name": "DataPulse Analytics",
+    "date": "2026-01-29",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with DataPulse Analytics to discuss upcoming renewal. Follow-up needed.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-020-001",
+    "account_id": 20,
+    "account_name": "DataPulse Analytics",
+    "date": "2026-03-20",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "VP of Engineering (their side)",
+      "Marcus Johnson"
+    ],
+    "summary": "Tense call with DataPulse Analytics. They opened by listing 6 unresolved support tickets, including 2 P1s that have been open for over 2 weeks. Their team is spending too much time on workarounds. They like the product conceptually but said 'reliability is non-negotiable.' Threatened to escalate to our leadership if P1s aren't resolved by Friday. Action items: escalate P1 tickets internally, daily status updates to customer until resolved.",
+    "sentiment": "Very Negative",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-020-004",
+    "account_id": 20,
+    "account_name": "DataPulse Analytics",
+    "date": "2026-03-25",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with DataPulse Analytics to discuss new team member onboarding. Follow-up needed.",
+    "sentiment": "Neutral",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-021-001",
+    "account_id": 21,
+    "account_name": "SwiftHire",
+    "date": "2025-11-20",
+    "type": "Support Escalation Review",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen",
+      "Support Lead"
+    ],
+    "summary": "Follow-up with SwiftHire after resolving the 2 P1 tickets. One was a race condition in our webhook delivery, the other was a permissions bug after their SSO migration. Customer acknowledged the fixes but said trust is damaged. They want a dedicated support channel and faster SLA for P1/P2 tickets. Currently not at risk of churning but satisfaction is low. Action items: proposal for premium support tier, schedule monthly reliability review.",
+    "sentiment": "Neutral-Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-021-002",
+    "account_id": 21,
+    "account_name": "SwiftHire",
+    "date": "2025-11-28",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "VP of Engineering (their side)",
+      "Sarah Chen"
+    ],
+    "summary": "Tense call with SwiftHire. They opened by listing 6 unresolved support tickets, including 2 P1s that have been open for over 2 weeks. Their team is spending too much time on workarounds. They like the product conceptually but said 'reliability is non-negotiable.' Threatened to escalate to our leadership if P1s aren't resolved by Friday. Action items: escalate P1 tickets internally, daily status updates to customer until resolved.",
+    "sentiment": "Very Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-021-004",
+    "account_id": 21,
+    "account_name": "SwiftHire",
+    "date": "2025-12-25",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with SwiftHire to discuss integration troubleshooting. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-021-003",
+    "account_id": 21,
+    "account_name": "SwiftHire",
+    "date": "2026-02-10",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with SwiftHire to discuss new team member onboarding. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-021-005",
+    "account_id": 21,
+    "account_name": "SwiftHire",
+    "date": "2026-02-10",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with SwiftHire to discuss feature question. Quick resolution.",
+    "sentiment": "Neutral",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-022-003",
+    "account_id": 22,
+    "account_name": "Beacon Insurance",
+    "date": "2025-11-04",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Aisha Rahman"
+    ],
+    "summary": "Brief call with Beacon Insurance to discuss upcoming renewal. Productive conversation.",
+    "sentiment": "Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-022-001",
+    "account_id": 22,
+    "account_name": "Beacon Insurance",
+    "date": "2025-12-18",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "Aisha Rahman"
+    ],
+    "summary": "Routine check-in with Beacon Insurance. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-022-002",
+    "account_id": 22,
+    "account_name": "Beacon Insurance",
+    "date": "2025-12-19",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "Aisha Rahman"
+    ],
+    "summary": "Conducted advanced training for Beacon Insurance's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "Aisha Rahman"
+  },
+  {
+    "meeting_id": "MTG-023-002",
+    "account_id": 23,
+    "account_name": "NexGen Robotics",
+    "date": "2025-10-24",
+    "type": "Re-engagement Meeting",
+    "attendees": [
+      "VP of CS (new)",
+      "Sarah Chen",
+      "Account Executive"
+    ],
+    "summary": "Attempted re-engagement with NexGen Robotics's new VP of CS. She was polite but non-committal. Said her priority is 'rationalizing the tech stack' and that she needs to understand what each tool does before committing. Usage continues to decline \u2014 only 3 of their original 12 active users logged in last month. She agreed to a product walkthrough next week. Action items: prepare customized demo, compile usage data showing past value delivered, identify quick wins.",
+    "sentiment": "Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-023-001",
+    "account_id": 23,
+    "account_name": "NexGen Robotics",
+    "date": "2025-11-19",
+    "type": "Escalation Call",
+    "attendees": [
+      "Interim CS Lead",
+      "IT Director",
+      "Sarah Chen",
+      "Engineering Lead"
+    ],
+    "summary": "Emergency call with NexGen Robotics after they reported data sync failures for 3 consecutive days. Their Salesforce integration broke after a Salesforce API version upgrade and our system didn't handle it gracefully. They expressed frustration that this is the second integration issue in 2 months. Engineering deployed a hotfix during the call. Need to rebuild trust. Action items: RCA document within 48 hours, weekly stability check-ins for next month.",
+    "sentiment": "Very Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-023-004",
+    "account_id": 23,
+    "account_name": "NexGen Robotics",
+    "date": "2025-11-28",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Sarah Chen"
+    ],
+    "summary": "Brief call with NexGen Robotics to discuss feature question. Quick resolution.",
+    "sentiment": "Positive",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-023-003",
+    "account_id": 23,
+    "account_name": "NexGen Robotics",
+    "date": "2026-02-03",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "Interim CS Lead",
+      "Sarah Chen"
+    ],
+    "summary": "Concerning check-in with NexGen Robotics. DAU has dropped 25% over the last 2 months. Primary champion (their CS Director) left the company 6 weeks ago and hasn't been replaced. New interim lead is unfamiliar with the platform and seemed disengaged during the call. They mentioned evaluating 'all vendor relationships.' Action items: urgently schedule executive re-engagement, prepare ROI deck, loop in AE.",
+    "sentiment": "Negative",
+    "csm": "Sarah Chen"
+  },
+  {
+    "meeting_id": "MTG-024-004",
+    "account_id": 24,
+    "account_name": "UrbanGrid Energy",
+    "date": "2025-12-26",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with UrbanGrid Energy to discuss quarterly planning. Good engagement from their team.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-024-005",
+    "account_id": 24,
+    "account_name": "UrbanGrid Energy",
+    "date": "2026-01-05",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CSM Lead",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with UrbanGrid Energy to discuss integration troubleshooting. Productive conversation.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-024-003",
+    "account_id": 24,
+    "account_name": "UrbanGrid Energy",
+    "date": "2026-02-17",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Priya Patel"
+    ],
+    "summary": "Brief call with UrbanGrid Energy to discuss feature question. Follow-up needed.",
+    "sentiment": "Neutral",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-024-002",
+    "account_id": 24,
+    "account_name": "UrbanGrid Energy",
+    "date": "2026-02-24",
+    "type": "Training Session",
+    "attendees": [
+      "CS Team (8 members)",
+      "Priya Patel"
+    ],
+    "summary": "Conducted advanced training for UrbanGrid Energy's CS team on custom alert configuration and API usage. 8 attendees, good engagement. Several 'aha moments' around the workflow builder \u2014 they didn't realize they could automate their weekly health report. Team lead asked about certification programs. Action items: send training recording, share workflow templates.",
+    "sentiment": "Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-024-001",
+    "account_id": 24,
+    "account_name": "UrbanGrid Energy",
+    "date": "2026-03-04",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CS Director",
+      "Priya Patel"
+    ],
+    "summary": "Routine check-in with UrbanGrid Energy. Usage is up 15% MoM. They've started using the reporting suite more heavily after the training session last month. One concern: the Zendesk integration occasionally drops tickets. Engineering is aware \u2014 ETA for fix is 2 weeks. Overall happy with the platform. Action items: follow up on Zendesk fix, share best practices doc for reporting.",
+    "sentiment": "Positive",
+    "csm": "Priya Patel"
+  },
+  {
+    "meeting_id": "MTG-025-001",
+    "account_id": 25,
+    "account_name": "ClearView Optics",
+    "date": "2025-11-20",
+    "type": "Monthly Check-in",
+    "attendees": [
+      "CSM Lead",
+      "Marcus Johnson"
+    ],
+    "summary": "Standard monthly sync with ClearView Optics. No major issues. Usage is steady. They're satisfied with current feature set but not exploring new capabilities proactively. Gently suggested they look at the AI insights module \u2014 they said they'd consider it next quarter. Renewal is 7 months out, no red flags. Action items: send AI insights one-pager, schedule demo if interested.",
+    "sentiment": "Neutral-Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-025-004",
+    "account_id": 25,
+    "account_name": "ClearView Optics",
+    "date": "2025-11-20",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "Admin",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with ClearView Optics to discuss integration troubleshooting. Follow-up needed.",
+    "sentiment": "Neutral",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-025-003",
+    "account_id": 25,
+    "account_name": "ClearView Optics",
+    "date": "2025-12-02",
+    "type": "Ad-hoc Call",
+    "attendees": [
+      "CS Director",
+      "Marcus Johnson"
+    ],
+    "summary": "Brief call with ClearView Optics to discuss upcoming renewal. Follow-up needed.",
+    "sentiment": "Positive",
+    "csm": "Marcus Johnson"
+  },
+  {
+    "meeting_id": "MTG-025-002",
+    "account_id": 25,
+    "account_name": "ClearView Optics",
+    "date": "2025-12-09",
+    "type": "Quarterly Business Review",
+    "attendees": [
+      "CS Director",
+      "VP of Operations",
+      "Marcus Johnson"
+    ],
+    "summary": "QBR with ClearView Optics. Presented usage analytics showing stable adoption across their team. They acknowledged value but flagged that leadership wants to see clearer ROI metrics for their board. Requested help building a business case deck. No churn risk but need to strengthen executive alignment. Action items: prepare ROI analysis, schedule exec sponsor meeting.",
+    "sentiment": "Neutral",
+    "csm": "Marcus Johnson"
+  }
+]
